@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="นโยบายความเป็นส่วนตัวของ CLOUDEX / CLOUDEX Privacy Policy" />
+    <meta name="theme-color" content="#fbfaf7" />
+    <title>Privacy Policy · CLOUDEX</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">ข้ามไปที่เนื้อหา / Skip to content</a>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="./">
+          <img src="favicon.svg" alt="" width="28" height="28" />
+          CLOUDEX
+        </a>
+        <nav class="site-nav" aria-label="Site">
+          <a href="privacy.html" aria-current="page">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ═════════════════════════════ ภาษาไทย ═════════════════════════════ -->
+      <section class="lang-section" lang="th" id="th">
+        <h1>นโยบายความเป็นส่วนตัว</h1>
+        <p class="meta">มีผลตั้งแต่ 26 พฤศจิกายน 2026</p>
+        <nav class="lang-switch" aria-label="ภาษา / Language">
+          <a href="#th">ไทย</a><a href="#en" hreflang="en">English</a>
+        </nav>
+
+        <p>
+          CLOUDEX เป็นโปรเจกต์จบของนักศึกษา รายวิชา Web Service ใช้จัดการไฟล์ใน Google Drive หลายบัญชีจากที่เดียว
+          นโยบายนี้อธิบายว่าเราเก็บข้อมูลอะไร ใช้ทำอะไร เก็บไว้นานเท่าไร และคุณควบคุมข้อมูลของคุณได้อย่างไร
+        </p>
+
+        <h2>1. ข้อมูลที่เราเก็บ</h2>
+        <h3>บัญชี CLOUDEX</h3>
+        <ul>
+          <li>อีเมล และชื่อที่แสดง</li>
+          <li>รหัสผ่าน เก็บเฉพาะค่า hash แบบ bcrypt เท่านั้น ไม่มีใคร (รวมถึงผู้พัฒนา) เห็นรหัสผ่านจริง</li>
+          <li>การตั้งค่า เช่น รอบการ sync อัตโนมัติ และประเภทการแจ้งเตือนที่เปิดไว้</li>
+        </ul>
+
+        <h3>ข้อมูลจาก Google (เมื่อคุณเชื่อมบัญชี Google Drive)</h3>
+        <ul>
+          <li>ข้อมูลโปรไฟล์พื้นฐานของบัญชี Google: อีเมล ชื่อ รูปโปรไฟล์ และรหัสบัญชี Google</li>
+          <li>
+            token สำหรับเรียก Google API ซึ่ง<strong>เข้ารหัสด้วย AES-256-GCM</strong>
+            ก่อนบันทึกลงฐานข้อมูล และไม่เคยถูกส่งไปที่เบราว์เซอร์
+          </li>
+          <li>ข้อมูลพื้นที่จัดเก็บ (ใช้ไปเท่าไร จากทั้งหมดเท่าไร)</li>
+          <li>
+            <strong>metadata ของไฟล์</strong>ที่คุณเป็นเจ้าของ เช่น ชื่อไฟล์ ประเภท ขนาด วันที่แก้ไข โฟลเดอร์ที่อยู่
+            สถานะถังขยะ และลิงก์สำหรับเปิดไฟล์/รูปตัวอย่างใน Google เพื่อให้ค้นหาและแสดงรายการไฟล์รวมทุกบัญชีได้
+          </li>
+        </ul>
+        <div class="note">
+          <p>
+            <strong>เนื้อหาของไฟล์ไม่ถูกเก็บไว้ใน CLOUDEX</strong> ตอนอัปโหลด ดาวน์โหลด หรือพรีวิว
+            ข้อมูลไฟล์จะถูกส่งผ่าน (stream) ระหว่างเบราว์เซอร์ของคุณกับ Google ทันที โดยไม่ถูกบันทึกลงดิสก์ของเซิร์ฟเวอร์
+          </p>
+        </div>
+
+        <h3>ข้อมูลการใช้งานเพื่อความปลอดภัย</h3>
+        <ul>
+          <li>
+            บันทึกกิจกรรม (activity log) เช่น การเข้าสู่ระบบ การเชื่อม/ถอดบัญชี การอัปโหลด พร้อมเวลา หมายเลข IP
+            และชนิดเบราว์เซอร์ บันทึกนี้<strong>ไม่มีชื่อไฟล์</strong>
+          </li>
+          <li>ประวัติการ sync และการแจ้งเตือนภายในแอป</li>
+        </ul>
+
+        <h3>คุกกี้</h3>
+        <p>
+          CLOUDEX ใช้เฉพาะคุกกี้ที่จำเป็นต่อการเข้าสู่ระบบ (session) และการเชื่อมบัญชี Google อย่างปลอดภัยเท่านั้น
+          คุกกี้ทั้งหมดตั้งค่า <code>httpOnly</code> ไม่มีคุกกี้โฆษณา และไม่มีเครื่องมือวิเคราะห์ (analytics) หรือ
+          tracker จากบุคคลที่สาม
+        </p>
+
+        <h2>2. เราใช้ข้อมูลทำอะไร</h2>
+        <ul>
+          <li>ให้คุณเข้าสู่ระบบ และรักษาความปลอดภัยของบัญชี</li>
+          <li>แสดงไฟล์และพื้นที่จัดเก็บจากทุกบัญชี Google Drive ที่คุณเชื่อมไว้</li>
+          <li>ทำสิ่งที่<strong>คุณสั่งเอง</strong>ในแอป: อัปโหลด ดาวน์โหลด พรีวิว เปลี่ยนชื่อ ย้าย ลบ และกู้คืนไฟล์</li>
+          <li>sync การเปลี่ยนแปลงจาก Google Drive ตามรอบที่คุณตั้งไว้</li>
+          <li>แจ้งเตือนคุณ เช่น sync ล้มเหลว หรือพื้นที่ใกล้เต็ม</li>
+          <li>ตรวจหาและป้องกันการใช้งานที่ผิดปกติ เช่น การเดารหัสผ่าน</li>
+        </ul>
+
+        <h2>3. การใช้ข้อมูลจาก Google API (Limited Use)</h2>
+        <p>
+          การใช้และการส่งต่อข้อมูลที่ CLOUDEX ได้รับจาก Google API ไปยังแอปอื่นใด จะเป็นไปตาม
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" hreflang="en"
+            >Google API Services User Data Policy</a
+          >
+          รวมถึงข้อกำหนด Limited Use โดยเฉพาะ:
+        </p>
+        <ul>
+          <li>ใช้ข้อมูลจาก Google เพื่อให้บริการฟีเจอร์ที่ผู้ใช้มองเห็นและสั่งใช้งานในแอปเท่านั้น</li>
+          <li>ไม่ขาย ไม่ส่งต่อ ไม่ใช้เพื่อโฆษณา และไม่ใช้ประเมินความน่าเชื่อถือทางการเงิน</li>
+          <li>ไม่ใช้ข้อมูลจาก Google ในการฝึกโมเดล AI / machine learning</li>
+          <li>ไม่มีมนุษย์คนใดอ่านข้อมูลของคุณ เว้นแต่คุณยินยอมเป็นรายกรณี จำเป็นเพื่อความปลอดภัย หรือกฎหมายกำหนด</li>
+        </ul>
+
+        <h2>4. ใครเห็นข้อมูลของคุณ</h2>
+        <ul>
+          <li><strong>คุณ</strong> เห็นไฟล์และข้อมูลทั้งหมดของบัญชีตัวเอง</li>
+          <li>
+            <strong>ผู้ดูแลระบบ CLOUDEX</strong> เห็นได้เพียง อีเมล ชื่อ สถานะบัญชี อีเมลและพื้นที่จัดเก็บของบัญชี
+            Google ที่เชื่อมไว้ และบันทึกกิจกรรม —
+            <strong>ไม่เห็นไฟล์ ชื่อไฟล์ หรือเนื้อหาไฟล์</strong> ระบบออกแบบไว้ไม่ให้เข้าถึงตั้งแต่ต้น
+          </li>
+          <li><strong>Google</strong> ประมวลผลไฟล์ของคุณตามปกติในฐานะผู้ให้บริการ Google Drive</li>
+          <li>เราไม่ขาย ไม่ให้เช่า และไม่แบ่งปันข้อมูลของคุณกับบุคคลที่สาม</li>
+        </ul>
+
+        <h2>5. ระยะเวลาเก็บข้อมูล</h2>
+        <p>ระบบลบข้อมูลที่หมดความจำเป็นโดยอัตโนมัติทุก 6 ชั่วโมง:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">ข้อมูล</th>
+                <th scope="col">เก็บไว้นาน</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>session การเข้าสู่ระบบ</td>
+                <td>อายุสูงสุด 7 วัน ลบหลังหมดอายุ 1 วัน</td>
+              </tr>
+              <tr>
+                <td>ข้อมูลชั่วคราวระหว่างเชื่อมบัญชี Google</td>
+                <td>10 นาที</td>
+              </tr>
+              <tr>
+                <td>การแจ้งเตือนที่อ่านแล้ว</td>
+                <td>90 วัน</td>
+              </tr>
+              <tr>
+                <td>ประวัติการ sync</td>
+                <td>90 วัน</td>
+              </tr>
+              <tr>
+                <td>บันทึกกิจกรรม (activity log)</td>
+                <td>365 วัน</td>
+              </tr>
+              <tr>
+                <td>token ของ Google และ metadata ของไฟล์</td>
+                <td>ตราบที่บัญชี Google นั้นยังเชื่อมอยู่</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>6. การถอนสิทธิ์และการลบข้อมูล</h2>
+        <ul>
+          <li>
+            <strong>ถอดบัญชี Google Drive:</strong> ไปที่เมนู My Drives แล้วกดถอดบัญชี CLOUDEX จะเพิกถอนสิทธิ์ที่
+            Google และลบ token กับ metadata ของไฟล์ทั้งหมดของบัญชีนั้นทันที
+          </li>
+          <li>
+            <strong>ถอนสิทธิ์จากฝั่ง Google:</strong> ที่
+            <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>
+            ได้ทุกเมื่อ
+          </li>
+          <li>
+            <strong>ลบบัญชี CLOUDEX:</strong> ส่งอีเมลมาที่ช่องทางติดต่อด้านล่าง เราจะเพิกถอนสิทธิ์ Google
+            ทุกบัญชีและลบข้อมูลทั้งหมดของคุณ ส่วนบันทึกกิจกรรมจะถูกตัดความเชื่อมโยงกับตัวคุณ และลบตามรอบ 365 วัน
+          </li>
+          <li>การลบข้อมูลใน CLOUDEX ไม่ลบไฟล์ใน Google Drive ของคุณ</li>
+        </ul>
+
+        <h2>7. ความปลอดภัย</h2>
+        <p>
+          รหัสผ่าน hash ด้วย bcrypt · token ของ Google เข้ารหัส AES-256-GCM · session อยู่ในคุกกี้
+          <code>httpOnly</code> + <code>SameSite=Strict</code> และหมุนเปลี่ยนทุกครั้งที่ใช้ ·
+          ทุกคำขอตรวจสิทธิ์ความเป็นเจ้าของข้อมูล · จำกัดจำนวนครั้งการเข้าสู่ระบบ · เชื่อมต่อ Google ด้วย OAuth 2.0 +
+          PKCE
+        </p>
+        <p>
+          ไม่มีระบบใดปลอดภัย 100% และ CLOUDEX เป็นโปรเจกต์เพื่อการศึกษา ปัจจุบันระบบรันบนเครื่องของผู้พัฒนาเพื่อการสาธิต
+        </p>
+
+        <h2>8. ผู้ใช้ที่อายุน้อย</h2>
+        <p>CLOUDEX ไม่ได้ออกแบบสำหรับเด็กอายุต่ำกว่า 13 ปี</p>
+
+        <h2>9. การเปลี่ยนแปลงนโยบาย</h2>
+        <p>หากมีการเปลี่ยนแปลง เราจะอัปเดตหน้านี้และวันที่มีผลด้านบน การเปลี่ยนแปลงที่สำคัญจะแจ้งในแอปด้วย</p>
+
+        <h2>10. ติดต่อ</h2>
+        <p>อีเมล: <a href="mailto:hack05052549@gmail.com">hack05052549@gmail.com</a></p>
+      </section>
+
+      <!-- ═════════════════════════════ English ═════════════════════════════ -->
+      <section class="lang-section" lang="en" id="en">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective 26 November 2026</p>
+        <nav class="lang-switch" aria-label="Language">
+          <a href="#th" hreflang="th">ไทย</a><a href="#en">English</a>
+        </nav>
+
+        <p>
+          CLOUDEX is a student senior project for a Web Service course. It lets you manage files in
+          several Google Drive accounts from one place. This policy explains what data we keep, why,
+          for how long, and how you stay in control of it.
+        </p>
+
+        <h2>1. Data we collect</h2>
+        <h3>Your CLOUDEX account</h3>
+        <ul>
+          <li>Email address and display name.</li>
+          <li>
+            Password, stored only as a bcrypt hash. Nobody, including the developer, can see your
+            actual password.
+          </li>
+          <li>Settings such as the auto-sync interval and which notifications are enabled.</li>
+        </ul>
+
+        <h3>Data from Google (when you connect a Google Drive account)</h3>
+        <ul>
+          <li>Basic Google profile information: email, name, profile picture and account ID.</li>
+          <li>
+            API tokens, <strong>encrypted with AES-256-GCM</strong> before they are stored and never
+            sent to the browser.
+          </li>
+          <li>Storage quota (used and total).</li>
+          <li>
+            <strong>File metadata</strong> for files you own: name, type, size, modified date,
+            parent folder, trash status, and Google's links to open the file or its thumbnail, so
+            files from all your accounts can be listed and searched together.
+          </li>
+        </ul>
+        <div class="note">
+          <p>
+            <strong>CLOUDEX does not store the contents of your files.</strong> Uploads, downloads
+            and previews are streamed between your browser and Google without being written to the
+            server's disk.
+          </p>
+        </div>
+
+        <h3>Security and usage records</h3>
+        <ul>
+          <li>
+            An activity log (for example sign-ins, connecting or disconnecting accounts, uploads)
+            with the time, IP address and browser type. It
+            <strong>never contains file names</strong>.
+          </li>
+          <li>Sync history and in-app notifications.</li>
+        </ul>
+
+        <h3>Cookies</h3>
+        <p>
+          CLOUDEX only uses cookies that are strictly necessary for signing in (your session) and
+          for connecting Google accounts securely. All of them are <code>httpOnly</code>. There are
+          no advertising cookies and no third-party analytics or trackers.
+        </p>
+
+        <h2>2. How we use data</h2>
+        <ul>
+          <li>To sign you in and keep your account secure.</li>
+          <li>To show files and storage from every Google Drive account you connect.</li>
+          <li>
+            To perform actions <strong>you request</strong> in the app: upload, download, preview,
+            rename, move, delete and restore files.
+          </li>
+          <li>To sync changes from Google Drive on the schedule you choose.</li>
+          <li>To notify you, for example when a sync fails or storage is almost full.</li>
+          <li>To detect and prevent abuse such as password guessing.</li>
+        </ul>
+
+        <h2>3. Use of Google API data (Limited Use)</h2>
+        <p>
+          CLOUDEX's use and transfer to any other app of information received from Google APIs will
+          adhere to the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy"
+            >Google API Services User Data Policy</a
+          >, including the Limited Use requirements. In particular:
+        </p>
+        <ul>
+          <li>Google user data is used only to provide user-facing features of the app.</li>
+          <li>
+            It is never sold, transferred, used for advertising, or used to determine
+            creditworthiness.
+          </li>
+          <li>It is never used to develop, improve or train AI / machine-learning models.</li>
+          <li>
+            No human reads your data unless you give consent for a specific case, it is necessary
+            for security, or it is required by law.
+          </li>
+        </ul>
+
+        <h2>4. Who can see your data</h2>
+        <ul>
+          <li><strong>You</strong> see all files and data of your own account.</li>
+          <li>
+            <strong>CLOUDEX administrators</strong> can see only your email, name, account status,
+            the email and storage quota of connected Google accounts, and the activity log —
+            <strong>never your files, file names or file contents</strong>. The system is built so
+            that administrators have no access to them at all.
+          </li>
+          <li><strong>Google</strong> processes your files as the provider of Google Drive.</li>
+          <li>We do not sell, rent or share your data with third parties.</li>
+        </ul>
+
+        <h2>5. Data retention</h2>
+        <p>Data that is no longer needed is deleted automatically every 6 hours:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Data</th>
+                <th scope="col">Kept for</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sign-in sessions</td>
+                <td>Up to 7 days; deleted 1 day after expiry</td>
+              </tr>
+              <tr>
+                <td>Temporary data while connecting a Google account</td>
+                <td>10 minutes</td>
+              </tr>
+              <tr>
+                <td>Read notifications</td>
+                <td>90 days</td>
+              </tr>
+              <tr>
+                <td>Sync history</td>
+                <td>90 days</td>
+              </tr>
+              <tr>
+                <td>Activity log</td>
+                <td>365 days</td>
+              </tr>
+              <tr>
+                <td>Google tokens and file metadata</td>
+                <td>As long as that Google account stays connected</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>6. Revoking access and deleting data</h2>
+        <ul>
+          <li>
+            <strong>Disconnect a Google Drive account</strong> under My Drives. CLOUDEX revokes its
+            access at Google and immediately deletes that account's tokens and all its file
+            metadata.
+          </li>
+          <li>
+            <strong>Revoke access from Google</strong> at any time at
+            <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+          </li>
+          <li>
+            <strong>Delete your CLOUDEX account</strong> by emailing the contact address below. We
+            revoke access to all your Google accounts and delete all your data. Activity-log entries
+            are detached from you and removed on the 365-day schedule.
+          </li>
+          <li>Deleting data in CLOUDEX never deletes files in your Google Drive.</li>
+        </ul>
+
+        <h2>7. Security</h2>
+        <p>
+          Passwords are hashed with bcrypt · Google tokens are encrypted with AES-256-GCM · sessions
+          live in <code>httpOnly</code>, <code>SameSite=Strict</code> cookies and are rotated on
+          every use · every request checks data ownership · sign-in attempts are rate-limited ·
+          Google is connected through OAuth 2.0 with PKCE.
+        </p>
+        <p>
+          No system is 100% secure, and CLOUDEX is an educational project. It currently runs on the
+          developer's own computer for demonstration.
+        </p>
+
+        <h2>8. Children</h2>
+        <p>CLOUDEX is not intended for children under 13.</p>
+
+        <h2>9. Changes to this policy</h2>
+        <p>
+          If this policy changes, we will update this page and the effective date above. Significant
+          changes will also be announced in the app.
+        </p>
+
+        <h2>10. Contact</h2>
+        <p>Email: <a href="mailto:hack05052549@gmail.com">hack05052549@gmail.com</a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <span>© 2026 CLOUDEX — student project</span>
+        <span> <a href="./">Home</a> · <a href="terms.html">Terms of Service</a> </span>
+      </div>
+    </footer>
+  </body>
+</html>
